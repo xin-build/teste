@@ -1,0 +1,43 @@
+{
+  "preset": "local",
+  "obj_file": "F:\\work\\mc\\MC_Render_Project\\01_inputs\\saves_and_schems\\Greenfield_Downtown_Expanded_Textured.obj",
+  "mtl_file": "F:\\work\\mc\\MC_Render_Project\\01_inputs\\saves_and_schems\\Greenfield_Downtown_Expanded_Textured.mtl",
+  "chunks_x": [
+    -22,
+    48
+  ],
+  "chunks_z": [
+    -60,
+    12
+  ],
+  "blocks_y": [
+    45,
+    255
+  ],
+  "grid_size": [
+    1136,
+    211,
+    1168
+  ],
+  "loaded_chunks": 5183,
+  "total_quads": 2841964,
+  "obj_bounds_bl": {
+    "x": [
+      -568.0,
+      568.0
+    ],
+    "y": [
+      -584.0,
+      584.0
+    ],
+    "z": [
+      0.0,
+      211.0
+    ]
+  },
+  "world_center_mc": [
+    216.0,
+    45,
+    -376.0
+  ]
+}

@@ -1,0 +1,54 @@
+newmtl MAT_SKYSCRAPER_WHITE
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 40.0
+map_Kd /tmp/mc_pixel_textures/MAT_SKYSCRAPER_WHITE.png
+
+newmtl MAT_DARK_ASPHALT_STEEL
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 40.0
+map_Kd /tmp/mc_pixel_textures/MAT_DARK_ASPHALT_STEEL.png
+
+newmtl MAT_GLASS_FACADE
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 40.0
+map_Kd /tmp/mc_pixel_textures/MAT_GLASS_FACADE.png
+
+newmtl MAT_EMISSIVE_LIGHT
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 40.0
+map_Kd /tmp/mc_pixel_textures/MAT_EMISSIVE_LIGHT.png
+
+newmtl MAT_WARM_BRICK
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 40.0
+map_Kd /tmp/mc_pixel_textures/MAT_WARM_BRICK.png
+
+newmtl MAT_WOOD_TIMBER
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 40.0
+map_Kd /tmp/mc_pixel_textures/MAT_WOOD_TIMBER.png
+
+newmtl MAT_FOLIAGE
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 40.0
+map_Kd /tmp/mc_pixel_textures/MAT_FOLIAGE.png
+
+newmtl MAT_WATER
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 40.0
+map_Kd /tmp/mc_pixel_textures/MAT_WATER.png
+
+newmtl MAT_STONE_NEUTRAL
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 40.0
+map_Kd /tmp/mc_pixel_textures/MAT_STONE_NEUTRAL.png
+
