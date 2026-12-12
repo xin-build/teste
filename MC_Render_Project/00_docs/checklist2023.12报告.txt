@@ -1,0 +1,196 @@
+创建的报告: 
+	2024/2/21	17:08:33
+
+项目名: checklist2023.12.aep
+
+将源文件收集到: 
+	F:\剪辑文件\工程文件\checklist2023.12文件夹
+
+收集的源文件: 全部
+
+收集的合成: 
+	MAX,Chromeo - Checklist (feat. Chromeo)
+	闪
+	2 合成 1
+	白色 纯色 3 合成 1
+	预合成 1
+	预合成 2
+	合成 1
+	预合成 3
+	预合成 4
+	黑色 纯色 3 合成 1
+	合成 2
+	文字
+	Han Animate 1
+	Han Animate 2
+	Han Animate 3
+	Han Animate 4
+	Han Animate 5
+	Han Animate 6
+	Han Animate 7
+	Han Animate 8
+	Han Animate 9
+	Han Animate 10
+	Han Animate 11
+	Han Animate 12
+	Han Animate 13
+	Han Animate 14
+	Han Animate 15
+	Han Animate 16
+	Han Animate 17
+	Han Animate 18
+	Han Animate 19
+	Han Animate 20
+	Han Animate 21
+	Han Animate 22
+	Han Animate 23
+	Han Animate 24
+	Han Animate 25
+	Han Animate 26
+	Han Animate 27
+	Han Animate 28
+	Han Animate 29
+	Han Animate 30
+	noise_Grid
+	noise_Pixel
+	_787515__diamonds
+	像素2
+	白色 纯色 5 合成 1
+	预合成 5
+	预合成 6
+	预合成 7
+	预合成 8
+	2023-12-31_22.08.05
+	预合成 9
+	
+收集的文件数: 14
+
+收集的文件大小: 831 MB
+
+收集的源文件: 
+	E:\AE剪辑文件\2022深度视频生成_AME\2023-12-31_19-42-19.mp4
+	E:\AE剪辑文件\2022深度视频生成_AME\2024-01-02_22-21-17.mp4
+	E:\AE剪辑文件\2022深度视频生成_AME\2024-01-03_12-57-02.mp4
+	E:\AE剪辑文件\2022深度视频生成_AME\2024-01-03_22-16-56.mp4
+	E:\FFOutput\flac\MAX,Chromeo - Checklist (feat. Chromeo).mp3
+	E:\QQ\PCL\.minecraft\versions\1.12.2-Forge 14.23.5.2855-OptiFine_G6_pre1\movies\2023-12-31_22.08.05.mp4
+	E:\QQ\PCL\.minecraft\versions\1.12.2-Forge 14.23.5.2855-OptiFine_G6_pre1\movies\2023-12-31_22.09.15.mp4
+	E:\QQ\PCL\.minecraft\versions\1.12.2-Forge 14.23.5.2855-OptiFine_G6_pre1\movies\2024-01-02_22.21.17.mp4
+	E:\QQ\PCL\.minecraft\versions\1.12.2-Forge 14.23.5.2855-OptiFine_G6_pre1\movies\2024-01-03_12.57.02.mp4
+	E:\QQ\PCL\.minecraft\versions\1.12.2-Forge 14.23.5.2855-OptiFine_G6_pre1\movies\2024-01-03_13.06.48.mp4
+	E:\QQ\PCL\.minecraft\versions\1.12.2-Forge 14.23.5.2855-OptiFine_G6_pre1\movies\2024-01-03_21.20.59.mp4
+	E:\QQ\PCL\.minecraft\versions\1.12.2-Forge 14.23.5.2855-OptiFine_G6_pre1\movies\2024-01-03_22.16.56.mp4
+	E:\QQ\PCL\.minecraft\versions\1.12.2-Forge 14.23.5.2855-OptiFine_G6_pre1\movies\2024-01-04_15.24.49.mp4
+	E:\QQ\PCL\.minecraft\versions\1.12.2-Forge 14.23.5.2855-OptiFine_G6_pre1\movies\2024-01-04_15.32.01.mp4
+	
+缺少的项数: 1
+
+渲染增效工具:
+	经典 3D
+	
+使用的效果: 49
+
+效果: BCC Color Balance
+	
+效果: BCC LED
+	
+效果: Bokeh
+	
+效果: CC Composite
+	
+效果: CC Line Sweep
+	
+效果: CC Pixel Polly
+	
+效果: CC RepeTile
+	
+效果: Deep Glow
+	
+效果: Looks
+	
+效果: Lumetri 颜色
+	
+效果: Optical Flares
+	
+效果: Particular
+	
+效果: S_Flicker
+	
+效果: S_WarpChroma
+	
+效果: Twixtor
+	
+效果: 百叶窗
+	
+效果: 边缘斜面
+	
+效果: 变换
+	
+效果: 查找边缘
+	
+效果: 低音和高音
+	
+效果: 定向模糊
+	
+效果: 分形杂色
+	
+效果: 复选框控制
+	
+效果: 高通/低通
+	
+效果: 勾画
+	
+效果: 滑块控制
+	
+效果: 基本文字
+	外部依存关系: 
+		{"mFontDataList":[{"familyName":"Arial","styleName":"Regular"}]}
+效果: 渐变擦除
+	
+效果: 角度控制
+	
+效果: 镜像
+	
+效果: 径向擦除
+	
+效果: 快速方框模糊
+	
+效果: 偏移
+	
+效果: 锐化
+	
+效果: 色调
+	
+效果: 色光
+	
+效果: 色阶
+	
+效果: 色相/饱和度
+	
+效果: 设置遮罩
+	
+效果: 梯度渐变
+	
+效果: 填充
+	
+效果: 湍流杂色
+	
+效果: 湍流置换
+	
+效果: 线性擦除
+	
+效果: 颜色控制
+	
+效果: 圆形
+	
+效果: 置换图
+	
+效果: 转换通道
+	
+效果: 最小/最大
+	
+
+图层: 文本图层
+	外部依存关系: 
+		字体系列:“Microsoft YaHei”，字体样式:“Bold”
+

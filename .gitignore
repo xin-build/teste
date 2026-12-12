@@ -1,0 +1,21 @@
+# Local tools, caches, and Python artifacts
+_tools/
+_cache/
+__pycache__/
+*.py[cod]
+
+# Blender auto-backup files
+*.blend1
+*.blend2
+
+# Stray temporary/diagnostic artifacts
+1000].sum()
+1kHz
+
+# Large binary assets exceeding GitHub's 100 MB file limit
+Greenfield v0.5.4.zip
+checklist.rar
+MC_Render_Project/01_inputs/saves_and_schems/Greenfield_Downtown_Expanded_Textured.obj
+MC_Render_Project/02_camera_and_rig/Greenfield_Downtown_Expanded.blend
+MC_Render_Project/03_blender_and_colab/Greenfield_Checklist_Animated_Master.blend
+MC_Render_Project/04_renders_and_outputs/Greenfield_LuBei_Checklist_Full39s_60FPS_Master.mp4
